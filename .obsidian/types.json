@@ -1,0 +1,13 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "grade": "number",
+    "datetoday": "date",
+    "01_": "multitext",
+    "subject": "text",
+    "date": "date",
+    "title": "text"
+  }
+}
